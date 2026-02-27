@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagercol Builders - Modern Construction</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* =========================
+   GLOBAL STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background: #000;
+    padding: 15px 0;
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    color: #FFD700;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.builders {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #fff;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #FFD700;
+}
+
+.enquiry-btn {
+    background: #FFD700;
+    color: #000 !important;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.enquiry-btn:hover {
+    background: #fff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+.about-us {
+    padding: 80px 10%;
+    background: #fff;
+}
+
+.about-us h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.about-highlight {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.about-us-text {
+    color: #000;
+}
+
+.about-container {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Image Gallery */
+.image-gallery {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 10px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* About Content */
+.about-content {
+    flex: 1;
+}
+
+.about-content p {
+    font-size: 17px;
+    color: #444;
+}
+
+.highlight-text {
+    color: #FFD700;
+    font-weight: 600;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 60px 10%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-logo-text {
+    color: #FFD700;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.footer-builders {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.footer-description {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+/* Social Icons */
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    background: #FFD700;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background: #fff;
+}
+
+/* Footer Links */
+.footer-column h3 {
+    margin-bottom: 20px;
+    color: #FFD700;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-column ul li a:hover {
+    color: #FFD700;
+}
+
+/* Contact List */
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+    }
+
+    .image-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* simple mobile version */
+    }
+
+    .hero {
+        height: 60vh;
+    }
+
+    .about-us h2 {
+        font-size: 28px;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg width='45' height='45' viewBox='0 0 45 45' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='10' y='15' width='25' height='25' fill='%23FFD700'/%3E%3Cpolygon points='22.5,5 35,15 10,15' fill='%23FFD700'/%3E%3C/svg%3E" alt="Nagercol">
+                <span class="logo-text">NAGERCOL<br><span class="builders">BUILDERS</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Plan & Pricing</a>
+                <a href="#projects">Projects</a>
+                <a href="#" class="enquiry-btn">Enquiry</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="image project_files/na build13.png" alt="Modern House" class="hero-image">
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-us" id="about">
+        <h2><span class="about-highlight">About</span> <span class="about-us-text">Us</span></h2>
+        
+        <div class="about-container">
+            <!-- Image Gallery -->
+            <div class="image-gallery">
+                <div class="gallery-item gallery-item-1">
+                    <img src="image project_files/na build.14.png" alt="Construction Site">
+                </div>
+                
+            </div>
+
+            <!-- Text Content -->
+            <div class="about-content">
+                <p>At <span class="highlight-text">Nagercol Builders</span> we specialize in constructing innovative and durable buildings tailored to your vision. With years of expertise and a commitment to excellence, we deliver projects that combine functionality, aesthetics, and sustainability. From design to delivery, we ensure every step of the process meets the highest standards.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Footer Column 1 -->
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="data:image/svg+xml,%3Csvg width='45' height='45' viewBox='0 0 45 45' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='10' y='15' width='25' height='25' fill='%23FFD700'/%3E%3Cpolygon points='22.5,5 35,15 10,15' fill='%23FFD700'/%3E%3C/svg%3E" alt="Nagercol">
+                    <span class="footer-logo-text">NAGERCOL<br><span class="footer-builders">BUILDERS</span></span>
+                </div>
+                <p class="footer-description">Nagercol Builders offering a range of services from residential and commercial building to interior design and renovation.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Column 2 -->
+            <div class="footer-column">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#pricing">Plans and Pricing</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 3 -->
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone-alt"></i> +91 9597751076, 9443102048</li>
+                    <li><i class="fas fa-envelope"></i> nagercoulbuilders2@gmail.com</li>
+                    <li><i class="fas fa-globe"></i> www.nagercoulbuilders.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 4/26A Adaikalapattinam, Pavoorchatram.</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

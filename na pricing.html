@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagercoil Builders - Design Packages</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-dark: #001a4d;
+    --primary-gold: #d4af37;
+    --primary-yellow: #ffd700;
+    --secondary-blue: #1a3a7a;
+    --text-dark: #333;
+    --text-light: #666;
+    --bg-light: #f5f5f5;
+    --white: #ffffff;
+    --accent-blue: #002d7a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+/* Navigation Header */
+.navbar {
+    background-color: var(--primary-dark);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-gold);
+}
+
+.enquiry-btn {
+    background-color: var(--primary-yellow);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    color: var(--primary-dark);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.enquiry-btn:hover {
+    background-color: var(--primary-gold);
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Packages Section */
+.packages-section {
+    padding: 60px 0;
+    background-color: var(--white);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.section-title .highlight {
+    color: var(--primary-gold);
+}
+
+.section-description {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: var(--text-light);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Package Buttons */
+.package-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.pkg-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.pkg-btn {
+    background-color: var(--primary-yellow);
+    color: var(--primary-dark);
+}
+
+.pkg-btn.active {
+    background-color: var(--primary-dark);
+    color: var(--white);
+}
+
+.pkg-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Package Card */
+.main-package-card {
+    max-width: 400px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.package-header {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.package-label {
+    background: linear-gradient(135deg, var(--primary-yellow) 0%, var(--primary-gold) 100%);
+    color: var(--primary-dark);
+    padding: 8px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    clip-path: polygon(0 0, 85% 0, 100% 50%, 85% 100%, 0 100%, 15% 50%);
+    position: relative;
+}
+
+.price-circle {
+    background: linear-gradient(180deg, var(--primary-gold) 0%, var(--secondary-blue) 100%);
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.price-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--white);
+    text-align: center;
+}
+
+.price-content i {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.unit {
+    font-size: 12px;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+.package-footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.footer-dot {
+    width: 12px;
+    height: 12px;
+    background-color: var(--primary-gold);
+    border-radius: 50%;
+    position: relative;
+}
+
+.footer-dot::before,
+.footer-dot::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    background-color: var(--text-dark);
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.footer-dot::before {
+    width: 40px;
+    right: 100%;
+    margin-right: 10px;
+}
+
+.footer-dot::after {
+    width: 40px;
+    left: 100%;
+    margin-left: 10px;
+}
+
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.detail-card {
+    background-color: var(--primary-yellow);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--primary-gold) 0%, #b8860b 100%);
+    color: var(--white);
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin: -25px -25px 20px -25px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-box {
+    font-size: 20px;
+}
+
+.details-list {
+    list-style: none;
+}
+
+.details-list li {
+    padding: 10px 0;
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+}
+
+.details-list li:last-child {
+    border-bottom: none;
+}
+
+.details-list i {
+    color: var(--primary-gold);
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    padding: 50px 0 30px;
+    margin-top: 60px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--primary-gold);
+}
+
+.footer-logo img {
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.footer-col p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    color: var(--primary-gold);
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-col ul a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul a:hover {
+    color: var(--primary-gold);
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+}
+
+.contact-list i {
+    color: var(--primary-gold);
+    font-size: 16px;
+    min-width: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero {
+        height: 250px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .package-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pkg-btn {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .price-circle {
+        width: 150px;
+        height: 150px;
+    }
+
+    .price {
+        font-size: 36px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .hero {
+        height: 200px;
+    }
+
+    .package-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .package-label {
+        width: 100%;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Nagercoil Builders">
+            </div>
+            <nav class="nav-links">
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Plan & Pricing</a>
+                <a href="#projects">Projects</a>
+                <button class="enquiry-btn">Enquiry</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Luxury Home Image -->
+    <section class="hero">
+        <img src="image project_files/na build.19.jpeg" alt="Luxury Home" class="hero-image">
+    </section>
+
+    <!-- Design Packages Section -->
+    <section class="packages-section">
+        <div class="container">
+            <h2 class="section-title">
+                Choose Your <span class="highlight">Design</span> Packages
+            </h2>
+            <p class="section-description">
+                Our Design Package feature allows you to select a construction design plan that best fits your vision and budget. Whether you need a basic, Standard, or Premium package, we offer tailored solutions with detailed architectural layouts, 3D renderings, and expert consultations. Simplify your construction journey with a design package that meets your needs!
+            </p>
+
+            <!-- Package Selection Buttons -->
+            <div class="package-buttons">
+                <button class="pkg-btn active" data-package="basic">Basic Package</button>
+                <button class="pkg-btn" data-package="standard">Standard Package</button>
+                <button class="pkg-btn" data-package="premium">Premium Package</button>
+            </div>
+
+            <!-- Main Package Card -->
+            <div class="main-package-card">
+                <div class="package-header">
+                    <span class="package-label">Basic</span>
+                    <span class="package-label">Package</span>
+                </div>
+                <div class="price-circle">
+                    <div class="price-content">
+                        <i class="fas fa-rupee-sign"></i>
+                        <span class="price">1600</span>
+                        <span class="unit">Per Sq Feet</span>
+                    </div>
+                </div>
+                <div class="package-footer">
+                    <div class="footer-dot"></div>
+                    <div class="footer-dot"></div>
+                </div>
+            </div>
+
+            <!-- Details Grid -->
+            <div class="details-grid">
+                <!-- Constructions -->
+                <div class="detail-card">
+                    <h3 class="card-header">
+                        <span class="icon-box">🏗️</span> Constructions
+                    </h3>
+                    <ul class="details-list">
+                        <li><i class="fas fa-check"></i> Plan - 2D Only</li>
+                        <li><i class="fas fa-check"></i> Foundation- Load Bearing(black stone Foundation)</li>
+                        <li><i class="fas fa-check"></i> Brick- Country Brick</li>
+                        <li><i class="fas fa-check"></i> Sand- M Sand</li>
+                        <li><i class="fas fa-check"></i> Cement- Shankar</li>
+                        <li><i class="fas fa-check"></i> Steel- 550 D TMT</li>
+                        <li><i class="fas fa-check"></i> Flooring- Tiles 40 Rs Per Sq Feet</li>
+                    </ul>
+                </div>
+
+                <!-- Electrical work -->
+                <div class="detail-card">
+                    <h3 class="card-header">
+                        <span class="icon-box">⚡</span> Electrical work
+                    </h3>
+                    <ul class="details-list">
+                        <li><i class="fas fa-check"></i> Wire- Kundan Switch- Hi Fi (Normal)</li>
+                        <li><i class="fas fa-check"></i> Switch Board- Wooden Board</li>
+                        <li><i class="fas fa-check"></i> Lights- Limited</li>
+                        <li><i class="fas fa-check"></i> Wiring- Single Phase Wires</li>
+                    </ul>
+                </div>
+
+                <!-- Plumbing & Painting -->
+                <div class="detail-card">
+                    <h3 class="card-header">
+                        <span class="icon-box">🔧</span> Plumbing & Painting
+                    </h3>
+                    <ul class="details-list">
+                        <li><i class="fas fa-check"></i> Sanitary item- I Western Closet + Normal Shower</li>
+                        <li><i class="fas fa-check"></i> Tape Fittings- PVC Fittings Normal</li>
+                        <li><i class="fas fa-check"></i> Painting- White wash Only</li>
+                        <li><i class="fas fa-check"></i> Overhead tank- 1000 Litre(One Piece)</li>
+                        <li><i class="fas fa-check"></i> 2000 Litre Sump+ Septic Tank free</li>
+                    </ul>
+                </div>
+
+                <!-- Extra work -->
+                <div class="detail-card">
+                    <h3 class="card-header">
+                        <span class="icon-box">🏢</span> Extra work
+                    </h3>
+                    <ul class="details-list">
+                        <li><i class="fas fa-check"></i> Temporary EB Connection</li>
+                        <li><i class="fas fa-check"></i> Compound Wall</li>
+                        <li><i class="fas fa-check"></i> Foundation Additional Height</li>
+                        <li><i class="fas fa-check"></i> Borewell + Motor Fittings + Labor Charges</li>
+                        <li><i class="fas fa-check"></i> Wood - Neem ( Nlight Window)</li>
+                        <li><i class="fas fa-check"></i> Door- Laminate Door</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Company Info -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="Nagercoil Builders">
+                    </div>
+                    <p>Nagercoil Builders offering a range of services from residential and commercial building to interior design and remodeling.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#pricing">Plans and Pricing</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-phone"></i> +91 9597751076, 9443102048</li>
+                        <li><i class="fas fa-envelope"></i> nagercoilbuilders2@gmail.com</li>
+                        <li><i class="fas fa-globe"></i> www.nagercoilbuilders.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 4/36A Adisaikapattinam, Pavuratharam.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
